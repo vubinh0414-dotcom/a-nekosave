@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Mèo tiết kiệm</string>
+    <string name="bio_title">Mở khoá Mèo tiết kiệm</string>
+    <string name="use_pin">Dùng mã PIN</string>
+    <string name="share_title">Xuất file dự phòng</string>
+</resources>
