@@ -262,7 +262,7 @@ class MainActivity : AppCompatActivity() {
             val url = URL(m.getString("url"))
             val host = url.host
             val google = host == "www.googleapis.com"
-            if (url.protocol != "https" || !(google || host == "api.coingecko.com" || host == "api.coinbase.com" || host == "giavang.org"))
+            if (url.protocol != "https" || !(google || host == "api.coingecko.com" || host == "api.coinbase.com" || host == "giavang.org" || host == "script.google.com" || host == "script.googleusercontent.com"))
                 return err("địa chỉ không được phép")
             val c = url.openConnection() as HttpURLConnection
             c.connectTimeout = 20000; c.readTimeout = 25000
